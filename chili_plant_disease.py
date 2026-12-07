@@ -419,8 +419,8 @@ def main():
 		classes = train_ds.classes
 		num_classes = len(classes)
 
-		train_loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=True, num_workers=2, pin_memory=True)
-		val_loader = DataLoader(val_ds, batch_size=args.batch_size, shuffle=False, num_workers=2, pin_memory=True)
+		train_loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=True, num_workers=2, pin_memory=torch.cuda.is_available())
+		val_loader = DataLoader(val_ds, batch_size=args.batch_size, shuffle=False, num_workers=2, pin_memory=torch.cuda.is_available())
 
 		device = "cuda" if torch.cuda.is_available() else "cpu"
 		model = build_model(num_classes=num_classes, model_name=args.model, pretrained=(not args.no_pretrained)).to(device)
@@ -528,7 +528,7 @@ def main():
 		if os.path.isdir(test_dir):
 			try:
 				test_ds = OpenCVDataset(test_dir, image_size=args.image_size, train=False)
-				test_loader = DataLoader(test_ds, batch_size=args.batch_size, shuffle=False, num_workers=2, pin_memory=True)
+				test_loader = DataLoader(test_ds, batch_size=args.batch_size, shuffle=False, num_workers=2, pin_memory=torch.cuda.is_available())
 				_, ts_preds, ts_tgts = eval_epoch(model, test_loader, criterion, device)
 				ts_acc = float((ts_preds == ts_tgts).mean())
 				print(f"Test Accuracy: {ts_acc*100:.2f}%")

@@ -44,6 +44,8 @@ Other files:
 
 ## Run
 
+Works on **Windows, macOS and Linux**. An NVIDIA GPU is used automatically if available; otherwise it runs on the CPU.
+
 ```bash
 pip install -r requirements.txt
 
@@ -55,8 +57,11 @@ python chili_plant_disease.py predict --image path/to/leaf.jpg
 
 # Web app (uses the trained model in outputs/exp_chili)
 streamlit run streamlit_app.py
+
+# Simple colour-feature + Random Forest baseline
+python chili_simple.py train
 ```
 
-Useful options: `--model small|resnet18`, `--no_pretrained`, `--epochs 25`, `--batch_size 32`, `--lr 1e-3`, `--image_size 224`.
+Run the commands from the project folder. Useful options: `--model small|resnet18`, `--no_pretrained`, `--epochs 25`, `--batch_size 32`, `--lr 1e-3`, `--image_size 224`.
 
 A trained model (`outputs/exp_chili/artifacts/best.pt`) is included, so the web app works without retraining.
