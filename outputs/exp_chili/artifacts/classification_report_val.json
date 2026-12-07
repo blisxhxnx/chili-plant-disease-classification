@@ -1,0 +1,45 @@
+{
+  "healthy": {
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1-score": 0.8888888888888888,
+    "support": 10.0
+  },
+  "leaf curl": {
+    "precision": 0.6428571428571429,
+    "recall": 0.9,
+    "f1-score": 0.75,
+    "support": 10.0
+  },
+  "leaf spot": {
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1-score": 0.9473684210526315,
+    "support": 10.0
+  },
+  "whitefly": {
+    "precision": 0.9090909090909091,
+    "recall": 1.0,
+    "f1-score": 0.9523809523809523,
+    "support": 10.0
+  },
+  "yellowish": {
+    "precision": 0.875,
+    "recall": 0.7,
+    "f1-score": 0.7777777777777778,
+    "support": 10.0
+  },
+  "accuracy": 0.86,
+  "macro avg": {
+    "precision": 0.8853896103896105,
+    "recall": 0.86,
+    "f1-score": 0.8632832080200501,
+    "support": 50.0
+  },
+  "weighted avg": {
+    "precision": 0.8853896103896105,
+    "recall": 0.86,
+    "f1-score": 0.8632832080200501,
+    "support": 50.0
+  }
+}

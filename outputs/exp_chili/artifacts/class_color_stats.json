@@ -1,0 +1,32 @@
+{
+  "healthy": {
+    "mean_green_ratio": 1.2707735756705751,
+    "std_green_ratio": 0.21172945719988306,
+    "mean_brightness": 0.41555196642875675,
+    "std_brightness": 0.08493706824277
+  },
+  "leaf curl": {
+    "mean_green_ratio": 1.4172004584831752,
+    "std_green_ratio": 0.25827686476827605,
+    "mean_brightness": 0.42186727168348925,
+    "std_brightness": 0.09232382927780704
+  },
+  "leaf spot": {
+    "mean_green_ratio": 1.3879455468858415,
+    "std_green_ratio": 0.2519994545856798,
+    "mean_brightness": 0.4378672497036556,
+    "std_brightness": 0.07929960102785068
+  },
+  "whitefly": {
+    "mean_green_ratio": 1.3453829145382232,
+    "std_green_ratio": 0.2636820855178111,
+    "mean_brightness": 0.43588159034649526,
+    "std_brightness": 0.09686383857636492
+  },
+  "yellowish": {
+    "mean_green_ratio": 1.4117470424659855,
+    "std_green_ratio": 0.2105875149222626,
+    "mean_brightness": 0.42035281310478845,
+    "std_brightness": 0.07080330197840025
+  }
+}
